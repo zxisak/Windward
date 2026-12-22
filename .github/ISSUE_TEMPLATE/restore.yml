@@ -3,11 +3,14 @@ description: A setting or app didn’t go back to how it was.
 body:
 - type: markdown
   attributes:
-    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+    value: |-
+      **This is public.** [Report security problems privately](https://github.com/zxisak/Windward/security/advisories/new).
+
+      Keep PC reports, logs, screenshots and backups on your PC. They can identify you.
 - type: textarea
   id: change
   attributes:
-    label: What were you trying to put back?
+    label: Which setting or app were you trying to restore?
     description: Name the setting or app and what it was like before.
   validations:
     required: true

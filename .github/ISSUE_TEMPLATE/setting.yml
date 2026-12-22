@@ -3,7 +3,10 @@ description: A tweak didn’t stick or Windows changed it after an update.
 body:
 - type: markdown
   attributes:
-    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+    value: |-
+      **This is public.** [Report security problems privately](https://github.com/zxisak/Windward/security/advisories/new).
+
+      Keep PC reports, logs, screenshots and backups on your PC. They can identify you.
 - type: textarea
   id: setting
   attributes:
@@ -15,7 +18,7 @@ body:
   id: when
   attributes:
     label: When did it change back?
-    description: After Apply, a restart or a Windows update? Was Keep my settings on?
+    description: After Apply, a restart or a Windows update? Was “Keep my settings” on?
   validations:
     required: true
 - type: input

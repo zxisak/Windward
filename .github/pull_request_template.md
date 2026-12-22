@@ -1,6 +1,9 @@
-<!-- Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. For a security fix, contact me privately before opening a pull request. -->
+<!-- This pull request will be public. Keep PC reports, logs, screenshots and backups on your PC. They can identify you.
+For a security fix, report the problem privately first.
+https://github.com/zxisak/Windward/security/advisories/new
+-->
 
-## What does this change and why?
+## What does this change in Windward and why?
 
 ## How did you test it?
 
