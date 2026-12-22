@@ -1,0 +1,11 @@
+body:
+- type: markdown
+  attributes:
+    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: topic
+  attributes:
+    label: What changed in Windward?
+    description: Mention any new defaults and whether existing settings carry over.
+  validations:
+    required: true

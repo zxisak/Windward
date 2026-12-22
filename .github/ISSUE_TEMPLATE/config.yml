@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+- name: Ask a question
+  url: https://github.com/zxisak/Windward/discussions/new?category=q-a
+  about: Ask what a Windows setting does before you change it.
+- name: Suggest a change
+  url: https://github.com/zxisak/Windward/discussions/new?category=ideas
+  about: Which Windows setting do you still change by hand?

@@ -1,0 +1,27 @@
+name: Trouble undoing a change
+description: A setting or app didn’t go back to how it was.
+body:
+- type: markdown
+  attributes:
+    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: change
+  attributes:
+    label: What were you trying to put back?
+    description: Name the setting or app and what it was like before.
+  validations:
+    required: true
+- type: textarea
+  id: result
+  attributes:
+    label: What happened when you tried to undo it?
+    description: Describe what you already tried. You don’t need to repeat the change.
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Which Windows and Windward versions are you using?
+    description: Include the Windows build if you know it.
+  validations:
+    required: true

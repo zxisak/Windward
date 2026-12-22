@@ -1,0 +1,11 @@
+body:
+- type: markdown
+  attributes:
+    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: topic
+  attributes:
+    label: Which tweaks worked well together for you?
+    description: Name the settings and what changed. Keep your exported profile on your PC.
+  validations:
+    required: true

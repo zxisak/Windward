@@ -1,0 +1,11 @@
+body:
+- type: markdown
+  attributes:
+    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: topic
+  attributes:
+    label: Which setting are you unsure about?
+    description: What do you want Windows to do? You can ask before pressing Apply.
+  validations:
+    required: true

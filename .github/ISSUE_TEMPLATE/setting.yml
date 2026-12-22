@@ -1,0 +1,27 @@
+name: A setting changed back
+description: A tweak didn’t stick or Windows changed it after an update.
+body:
+- type: markdown
+  attributes:
+    value: Leave out PC reports, logs, screenshots and backups. They can identify you or your PC. If you found a security problem, contact me privately. Keep the details out of this thread.
+- type: textarea
+  id: setting
+  attributes:
+    label: Which setting changed?
+    description: What did you pick in Windward, and what does Windows show now?
+  validations:
+    required: true
+- type: textarea
+  id: when
+  attributes:
+    label: When did it change back?
+    description: After Apply, a restart or a Windows update? Was Keep my settings on?
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: Which Windows and Windward versions are you using?
+    description: Include the Windows build if you know it.
+  validations:
+    required: true
